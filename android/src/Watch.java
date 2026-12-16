@@ -153,7 +153,8 @@ public final class Watch extends AccessibilityService {
                       android.widget.Toast
                           .makeText(Watch.this, answer.text, android.widget.Toast.LENGTH_LONG)
                           .show();
-                      if (Bridge.prefs(Watch.this).getBoolean("lock", false))
+                      if (Bridge.prefs(Watch.this).getString("endpoint", "").isEmpty()
+                          && Bridge.prefs(Watch.this).getBoolean("lock", false))
                         performGlobalAction(GLOBAL_ACTION_LOCK_SCREEN);
                     }
                   });
