@@ -1,0 +1,18 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="app.focusvision.mobile" android:versionCode="6" android:versionName="2.0">
+    <uses-sdk android:minSdkVersion="34" android:targetSdkVersion="34"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <application android:allowBackup="false" android:debuggable="false" android:usesCleartextTraffic="false"
+        android:label="专注守护 · 独立版" android:icon="@drawable/mark"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        <activity android:name=".Panel" android:launchMode="singleTask" android:exported="true" android:resizeableActivity="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <service android:name=".Watch" android:label="亮屏全屏审核 · OpenAI" android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" android:exported="true">
+            <intent-filter><action android:name="android.accessibilityservice.AccessibilityService"/></intent-filter>
+            <meta-data android:name="android.accessibilityservice" android:resource="@xml/watch"/>
+        </service>
+    </application>
+</manifest>

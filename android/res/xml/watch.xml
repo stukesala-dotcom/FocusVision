@@ -1,0 +1,1 @@
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android" android:description="@string/watch_description" android:accessibilityFeedbackType="feedbackGeneric" android:canTakeScreenshot="true" android:canRetrieveWindowContent="false" android:canPerformGestures="false" android:notificationTimeout="100" />

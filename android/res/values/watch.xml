@@ -1,0 +1,1 @@
+<resources><string name="watch_description">亮屏解锁时每 2 分钟截取整个主屏幕，含聊天和通知，直接发送到 OpenAI。双重命中成人内容时提醒，可选锁屏。息屏暂停，可在此关闭服务。不读取控件，不执行触摸手势。</string></resources>
